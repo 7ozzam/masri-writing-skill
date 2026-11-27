@@ -1,0 +1,4 @@
+interface:
+  display_name: "Masri Writing | الكتابة بالمصري"
+  short_description: "Write and edit natural Egyptian Arabic"
+  default_prompt: "Use $masri-writing to rewrite this in everyday Egyptian Arabic for the intended reader."
