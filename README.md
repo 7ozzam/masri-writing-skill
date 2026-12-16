@@ -1,3 +1,5 @@
+![Masri Writing — الكتابة بالمصري (Natural Egyptian Arabic for Apps, Scripts & Captions)](assets/cover.jpg)
+
 # Masri Writing Skill | الكتابة بالمصري
 
 An open-source Agent Skill for writing, editing, and translating natural Egyptian Arabic (عامية مصرية). It adapts to the reader and the format, from a one-line app error to a work message, social post, spoken script, or speech-to-text transcript and video captions.
