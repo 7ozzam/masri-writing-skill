@@ -1,6 +1,6 @@
 ---
 name: masri-writing
-description: Write, rewrite, translate, or review natural Egyptian Arabic (Masri, عامية مصرية) for messages, product copy, social posts, articles, and spoken scripts. Use when the requested language is Egyptian Arabic or when existing Egyptian Arabic sounds formal, translated, or stiff.
+description: Write, rewrite, translate, or review natural Egyptian Arabic (Masri, عامية مصرية) for messages, product copy, social posts, articles, spoken scripts, ASR transcripts, video subtitles, and hooks. Use when the requested language is Egyptian Arabic, when existing Egyptian Arabic sounds formal or stiff, or when cleaning up raw speech-to-text transcripts and captions from Egyptian Arabic audio or video.
 license: MIT
 ---
 
@@ -21,6 +21,7 @@ Write Egyptian Arabic that suits the reader, occasion, and format. Default to br
 - **Support and work:** Use clear, respectful everyday Egyptian. Match established forms of address and write a concrete next step.
 - **Chat and social:** Match the relationship and the writer’s style. Particles like «طب»، «بقى»، and «خلاص» work when they carry meaning. Use Arabizi, expressive spelling, laughter, or heavier code-switching when the user requests that register or the source already uses it.
 - **Articles and spoken scripts:** Give each sentence one main idea. Read for rhythm and use a longer explanation where the reader needs it. Keep technical terms the audience expects.
+- **Transcripts, captions, and video hooks:** Fix speech-to-text phonetic errors using surrounding context while keeping the speaker’s exact meaning, dialect, and timestamps intact. Never turn spoken Egyptian into formal Arabic. For ASR repair patterns, Whisper hints, and subtitle sizing, use [the transcript and captions guide](references/transcript-and-captions.md).
 
 ## Return the requested output
 

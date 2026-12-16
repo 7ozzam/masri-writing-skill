@@ -1,8 +1,8 @@
 # Masri Writing Skill | الكتابة بالمصري
 
-An open-source Agent Skill for writing, editing, and translating natural Egyptian Arabic (عامية مصرية). It adapts to the reader and the format, from a one-line app error to a work message, social post, or spoken script.
+An open-source Agent Skill for writing, editing, and translating natural Egyptian Arabic (عامية مصرية). It adapts to the reader and the format, from a one-line app error to a work message, social post, spoken script, or speech-to-text transcript and video captions.
 
-لو عايز تكتب بالمصري أو تراجع كلام حاسس إنه مترجم حرفي، استخدم مهارة `masri-writing`. بتظبط صياغة الكلام على حسب مين هيقراه وبتحافظ على المعنى والتفاصيل.
+لو عايز تكتب بالمصري أو تراجع كلام حاسس إنه مترجم حرفي — أو تنظّف تفريغ صوتي (transcript) وكابشنز لفيديو بالمصري — استخدم مهارة `masri-writing`. بتظبط صياغة الكلام على حسب مين هيقراه وبتحافظ على المعنى والتفاصيل.
 
 ## Share this with your agent
 
@@ -24,7 +24,7 @@ You can target Codex, Claude Code, or Cursor by passing `--agent codex`, `--agen
 npx skills add 7ozzam/masri-writing-skill --list
 ```
 
-For manual installation, copy the whole [`skills/masri-writing/`](skills/masri-writing/) folder into your client’s skill directory. The folder uses the [Agent Skills format](https://agentskills.io/specification) and includes the linked references. In a chat without skill installation, share [SKILL.md](skills/masri-writing/SKILL.md) and the two [reference files](skills/masri-writing/references/), then ask the agent to follow them for the task.
+For manual installation, copy the whole [`skills/masri-writing/`](skills/masri-writing/) folder into your client’s skill directory. The folder uses the [Agent Skills format](https://agentskills.io/specification) and includes the linked references. In a chat without skill installation, share [SKILL.md](skills/masri-writing/SKILL.md) and the [reference files](skills/masri-writing/references/), then ask the agent to follow them for the task.
 
 ## Try it
 
